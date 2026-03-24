@@ -1,0 +1,23 @@
+name: interest-rate-liquidity-risk
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy=1.26.*
+  - pandas=2.1.*
+  - scipy=1.11.*
+  - statsmodels=0.14.*
+  - matplotlib=3.8.*
+  - seaborn=0.13.*
+  - plotly=5.18.*
+  - jupyter=1.0.*
+  - ipykernel=6.29.*
+  - pyyaml=6.0.*
+  - tqdm=4.66.*
+  - pytest=7.4.*
+  - pytest-cov=4.1.*
+  - pip
+  - pip:
+      - QuantLib-Python~=1.31
+      - python-dotenv~=1.0

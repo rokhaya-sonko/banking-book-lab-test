@@ -1,0 +1,50 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy / type checkers
+.mypy_cache/
+.dmypy.json
+
+# IDE / editor configs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Data files (keep folder structure, ignore actual data)
+interest-rate-liquidity-risk/data/raw/*
+interest-rate-liquidity-risk/data/processed/*
+interest-rate-liquidity-risk/data/synthetic/*
+!interest-rate-liquidity-risk/data/**/.gitkeep
+
+# Secrets / credentials
+*.env
+secrets.yml
